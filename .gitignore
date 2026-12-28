@@ -1,0 +1,7 @@
+# Fichier de TP non redistribué
+donnees/SalariesData.csv
+# R et RStudio
+.Rhistory
+.RData
+.Rproj.user/
+*.html
