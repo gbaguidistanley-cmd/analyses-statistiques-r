@@ -23,7 +23,7 @@ confiance, colinéarité (VIF), régression logistique, séparation apprentissag
 
 ## Relancer les analyses
 
-1. Installer [R](https://cran.r-project.org/) et [RStudio](https://posit.co/download/rstudio-desktop/).
+1. Installer [R](https://cran.r-project.org/) et [RStudio](https://docs.posit.co/ide/user/download.html).
 2. Dans RStudio : `install.packages("rmarkdown")`.
 3. Ouvrir `02_vins.Rmd`, puis cliquer sur **Knit**. `01_salaires.Rmd` demande un fichier de TP que je ne peux pas
    redistribuer (voir [donnees/LISEZMOI.md](donnees/LISEZMOI.md)) ; ses résultats sont visibles dans [01_salaires.md](01_salaires.md).
